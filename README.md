@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/suhasrahul/gnome-ai-usage/releases/latest"><img src="https://img.shields.io/github/v/release/suhasrahul/gnome-ai-usage?style=for-the-badge&labelColor=1e1e2e&color=cba6f7&label=release" alt="Latest release"></a>
-  <img src="https://img.shields.io/badge/GNOME-51-89b4fa?style=for-the-badge&labelColor=1e1e2e&logo=gnome&logoColor=cdd6f4" alt="GNOME 51">
+  <img src="https://img.shields.io/badge/GNOME-48%20%E2%80%93%2051-89b4fa?style=for-the-badge&labelColor=1e1e2e&logo=gnome&logoColor=cdd6f4" alt="GNOME 48 to 51">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-GPL--2.0--or--later-a6e3a1?style=for-the-badge&labelColor=1e1e2e" alt="GPL-2.0-or-later"></a>
   <img src="https://img.shields.io/badge/network-none-f5c2e7?style=for-the-badge&labelColor=1e1e2e" alt="No network access">
 </p>
@@ -30,7 +30,7 @@
 
 ### ✦ Requirements
 
-- GNOME Shell **51**
+- GNOME Shell **48, 49, 50 or 51**
 - **Python 3** (already on Fedora, Ubuntu and most desktops)
 - [Claude Code](https://claude.com/claude-code) on the same machine
 

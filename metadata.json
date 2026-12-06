@@ -2,7 +2,12 @@
   "uuid": "ai-usage@suhasrahul.github.io",
   "name": "AI Usage",
   "description": "Shows AI token usage per model in the top bar, read from Claude Code's local logs.",
-  "shell-version": ["51"],
+  "shell-version": [
+    "48",
+    "49",
+    "50",
+    "51"
+  ],
   "url": "https://github.com/suhasrahul/gnome-ai-usage",
-  "version-name": "1.0"
+  "version-name": "1.1"
 }
