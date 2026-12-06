@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300">
+  <defs>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#cba6f7"/><stop offset="0.55" stop-color="#f5c2e7"/><stop offset="1" stop-color="#89b4fa"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#cba6f7" stop-opacity="0.35"/><stop offset="1" stop-color="#cba6f7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="300" rx="24" fill="#11111b"/>
+  <rect x="1" y="1" width="958" height="298" rx="23" fill="none" stroke="#313244"/>
+  <!-- top bar strip -->
+  <rect x="24" y="22" width="912" height="34" rx="17" fill="#1e1e2e"/>
+  <text x="48" y="44" font-family="Inter, Cantarell, 'Segoe UI', sans-serif" font-size="14" fill="#a6adc8">Activities</text>
+  <text x="480" y="44" text-anchor="middle" font-family="Inter, Cantarell, 'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#cdd6f4">Sat 5 Dec  15:57</text>
+  <rect x="770" y="27" width="96" height="24" rx="12" fill="#313244"/>
+  <path transform="translate(780 31) scale(1)" fill="#cba6f7" d="M7 1.5c.4 2.9 1.6 4.1 4.5 4.5-2.9.4-4.1 1.6-4.5 4.5-.4-2.9-1.6-4.1-4.5-4.5C5.4 5.6 6.6 4.4 7 1.5zM12.5 9c.2 1.6.9 2.3 2.5 2.5-1.6.2-2.3.9-2.5 2.5-.2-1.6-.9-2.3-2.5-2.5 1.6-.2 2.3-.9 2.5-2.5z"/>
+  <text x="804" y="44" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13" font-weight="700" fill="#cdd6f4">23.0M</text>
+  <circle cx="890" cy="39" r="5" fill="#a6e3a1"/><circle cx="908" cy="39" r="5" fill="#89b4fa"/>
+  <!-- sparkle -->
+  <circle cx="168" cy="178" r="96" fill="url(#halo)"/>
+  <path transform="translate(96 108) scale(9)" fill="url(#glow)" d="M7 1.5c.4 2.9 1.6 4.1 4.5 4.5-2.9.4-4.1 1.6-4.5 4.5-.4-2.9-1.6-4.1-4.5-4.5C5.4 5.6 6.6 4.4 7 1.5zM12.5 9c.2 1.6.9 2.3 2.5 2.5-1.6.2-2.3.9-2.5 2.5-.2-1.6-.9-2.3-2.5-2.5 1.6-.2 2.3-.9 2.5-2.5z"/>
+  <!-- title -->
+  <text x="300" y="168" font-family="Inter, Cantarell, 'Segoe UI', sans-serif" font-size="64" font-weight="800" fill="#cdd6f4">AI Usage</text>
+  <text x="302" y="206" font-family="Inter, Cantarell, 'Segoe UI', sans-serif" font-size="21" fill="#a6adc8">Your AI token usage per model, right in the GNOME top bar</text>
+  <!-- palette -->
+  <g transform="translate(302 236)">
+    <rect width="40" height="8" rx="4" fill="#f5e0dc"/><rect x="48" width="40" height="8" rx="4" fill="#f5c2e7"/>
+    <rect x="96" width="40" height="8" rx="4" fill="#cba6f7"/><rect x="144" width="40" height="8" rx="4" fill="#f38ba8"/>
+    <rect x="192" width="40" height="8" rx="4" fill="#fab387"/><rect x="240" width="40" height="8" rx="4" fill="#f9e2af"/>
+    <rect x="288" width="40" height="8" rx="4" fill="#a6e3a1"/><rect x="336" width="40" height="8" rx="4" fill="#94e2d5"/>
+    <rect x="384" width="40" height="8" rx="4" fill="#89dceb"/><rect x="432" width="40" height="8" rx="4" fill="#74c7ec"/>
+    <rect x="480" width="40" height="8" rx="4" fill="#89b4fa"/><rect x="528" width="40" height="8" rx="4" fill="#b4befe"/>
+  </g>
+</svg>

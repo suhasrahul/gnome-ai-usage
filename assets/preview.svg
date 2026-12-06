@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="520" viewBox="0 0 400 520" font-family="Inter, Cantarell, 'Segoe UI', sans-serif">
+  <rect width="400" height="520" rx="22" fill="#1e1e2e"/>
+  <rect x="0.5" y="0.5" width="399" height="519" rx="21.5" fill="none" stroke="#313244"/>
+  <text x="26" y="44" font-size="17" font-weight="700" fill="#cdd6f4">AI usage</text>
+  <text x="374" y="44" text-anchor="end" font-size="12" fill="#6c7086">updated 15:57</text>
+  <!-- tabs -->
+  <rect x="26" y="62" width="64" height="28" rx="14" fill="#cba6f7"/><text x="58" y="81" text-anchor="middle" font-size="13" font-weight="700" fill="#11111b">Today</text>
+  <rect x="98" y="62" width="72" height="28" rx="14" fill="#313244"/><text x="134" y="81" text-anchor="middle" font-size="13" fill="#a6adc8">7 days</text>
+  <rect x="178" y="62" width="66" height="28" rx="14" fill="#313244"/><text x="211" y="81" text-anchor="middle" font-size="13" fill="#a6adc8">Month</text>
+  <rect x="252" y="62" width="76" height="28" rx="14" fill="#313244"/><text x="290" y="81" text-anchor="middle" font-size="13" fill="#a6adc8">All time</text>
+  <!-- total -->
+  <text x="26" y="140" font-size="34" font-weight="800" fill="#cba6f7">23.0M</text>
+  <text x="26" y="162" font-size="13" fill="#a6adc8">tokens · 241 replies · 151K written</text>
+  <!-- model cards -->
+  <g transform="translate(18 180)">
+    <rect width="364" height="94" rx="14" fill="#181825"/>
+    <text x="14" y="26" font-size="14" font-weight="700" fill="#cdd6f4">Opus 5.5</text>
+    <text x="350" y="26" text-anchor="end" font-size="14" font-weight="700" fill="#cba6f7">18.4M · 80%</text>
+    <rect x="14" y="38" width="336" height="6" rx="3" fill="#313244"/><rect x="14" y="38" width="336" height="6" rx="3" fill="#cba6f7"/>
+    <text x="14" y="64" font-size="12" fill="#7f849c">182 replies · in 412 · out 118K</text>
+    <text x="14" y="82" font-size="12" fill="#7f849c">cache: write 231K · read 18.0M</text>
+  </g>
+  <g transform="translate(18 284)">
+    <rect width="364" height="94" rx="14" fill="#181825"/>
+    <text x="14" y="26" font-size="14" font-weight="700" fill="#cdd6f4">Sonnet 5.5</text>
+    <text x="350" y="26" text-anchor="end" font-size="14" font-weight="700" fill="#cba6f7">3.9M · 17%</text>
+    <rect x="14" y="38" width="336" height="6" rx="3" fill="#313244"/><rect x="14" y="38" width="71" height="6" rx="3" fill="#cba6f7"/>
+    <text x="14" y="64" font-size="12" fill="#7f849c">44 replies · in 96 · out 27K</text>
+    <text x="14" y="82" font-size="12" fill="#7f849c">cache: write 52K · read 3.8M</text>
+  </g>
+  <g transform="translate(18 388)">
+    <rect width="364" height="94" rx="14" fill="#181825"/>
+    <text x="14" y="26" font-size="14" font-weight="700" fill="#cdd6f4">Haiku 5.5</text>
+    <text x="350" y="26" text-anchor="end" font-size="14" font-weight="700" fill="#cba6f7">690K · 3%</text>
+    <rect x="14" y="38" width="336" height="6" rx="3" fill="#313244"/><rect x="14" y="38" width="13" height="6" rx="3" fill="#cba6f7"/>
+    <text x="14" y="64" font-size="12" fill="#7f849c">15 replies · in 30 · out 6.1K</text>
+    <text x="14" y="82" font-size="12" fill="#7f849c">cache: write 9.8K · read 674K</text>
+  </g>
+  <text x="26" y="505" font-size="12" fill="#6c7086">Source: Claude Code logs (~/.claude/projects)</text>
+</svg>
